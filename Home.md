@@ -1,1 +1,1 @@
-Welcome to the lightsabermod wiki!
+how did i even get here
